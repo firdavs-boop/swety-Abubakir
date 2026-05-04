@@ -1,0 +1,62 @@
+.d{
+    background-color: aquamarine;
+    border-radius: 55px;
+    text-align: center;
+   height:60px;
+    border: 2px solid red ;
+}
+.s{
+    color: red;
+}
+.g{
+    color: green;
+}
+.e{
+    color: rgb(94, 194, 94);
+    background-color: yellow;
+    text-align: center;
+}
+.y{
+    width: 500px;
+    height: 350px;
+}
+.t{
+    width: 1000px;
+    height: 200px;
+}
+.h{
+    color: green;
+}
+.n{
+    width: 1000px;
+}
+.u{
+    background-color: blue;
+    color: white;
+
+}
+.m{
+    background-color: yellow;
+}
+.ik{
+    color: white;
+    background-color: black;
+}
+.iu{
+    color: white;
+    background-color: red;
+}
+.rt{
+    color: white;
+    background-color: green;
+    border: 1px solid white;
+}
+.gh{
+    color: white;
+    background-color: blue;
+    border: 1px solid white;
+}
+.hj{
+    border: 1px solid white;
+    border-collapse: collapse;
+}
